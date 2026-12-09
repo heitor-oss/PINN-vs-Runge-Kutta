@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saídas geradas pelos notebooks
+resultados/
+
+# Sistema
+.DS_Store
+Thumbs.db
